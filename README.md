@@ -15,7 +15,7 @@
 
 <br>
 
-### 🔵 [View Live Power BI Dashboard](YOUR_POWER_BI_LINK_HERE)
+### 🔵 [View Live Power BI Dashboard]([YOUR_POWER_BI_LINK_HERE](https://app.powerbi.com/view?r=eyJrIjoiZjQzOTkzNTMtZGJhNS00MzljLTg2NTItOGI0NmM2MzY0NGRlIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9))
 
 📄 [View Full Dashboard PDF](05_Report/Customer-Behavior-Revenue-Analytics.pdf)
 
